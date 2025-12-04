@@ -24,7 +24,8 @@ public class LocationIndicator extends HudComponent {
 
     int xLoc = mc.player.getBlockPos().getX();
     int zLoc = mc.player.getBlockPos().getZ();
+    int yLoc = mc.player.getBlockPos().getY();
 
-    drawFont(mc, m, String.format("%d / %d", xLoc, zLoc), x, y);
+    drawFont(mc, m, String.format("%d / %d", xLoc, zLoc, yLoc), x, y);
   }
 }
